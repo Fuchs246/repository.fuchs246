@@ -307,9 +307,9 @@ v1.20.0
         <license>Apache 2.0</license>
         <source>https://github.com/kodi-community-addons/script.module.thetvdb</source>
         <platform>all</platform>
-	<assets>
-	  <icon>icon.png</icon>
-	</assets>
+		<assets>
+			<icon>icon.png</icon>
+		</assets>
     </extension>
 </addon>
 <addon id="script.skin.helper.backgrounds" name="Skin Helper Service Backgrounds" version="1.0.37" provider-name="marcelveldt and others">
