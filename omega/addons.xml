@@ -291,7 +291,7 @@ v1.20.0
 </addon>
 <addon id="script.module.thetvdb"
        name="The TVDB API v2"
-       version="1.0.35"
+       version="1.0.37"
        provider-name="marcelveldt and others">
     <requires>
 		<import addon="xbmc.python" version="3.0.0"/>
@@ -467,10 +467,10 @@ v1.20.0
         <source>https://github.com/kodi-community-addons/script.skin.helper.widgets</source>
     </extension>
 </addon>
-<addon id="script.tv.show.next.aired" name="TV Show - Next Aired" version="8.0.4" provider-name="WayneD,marcelveldt and others">
+<addon id="script.tv.show.next.aired" name="TV Show - Next Aired" version="8.1.0" provider-name="WayneD,marcelveldt and others">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
-        <import addon="script.module.thetvdb" version="1.0.34" />
+        <import addon="script.module.thetvdb" version="1.0.37" />
         <import addon="script.module.infotagger" version="0.0.3" />
 	</requires>
 	<extension point="xbmc.python.script" library="default.py">
